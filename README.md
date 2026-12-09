@@ -1,5 +1,5 @@
 
-# Hi, I'm Fiza Kaleem! 👋
+# Hi, I'm Fizza Kaleem! 👋
 
 ### Aspiring Product Engineer
 
